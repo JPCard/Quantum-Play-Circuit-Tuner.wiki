@@ -2,9 +2,9 @@
 
 ## Genero: Puzzles
 
-## Subgeneros:
+## Subgéneros:
 
-## Mecanicas:  
+## Mecánicas:  
                * Cambiar el estado de un qbit representado con una esfera y un vector.
                * Uso de compuertas lógicas disponibles limitadas o no para cada nivel.
 
@@ -13,12 +13,13 @@
                * Explorar niveles personalizados.
                * Ratear los niveles personalizados.
 
-## Dinamicas: 
-               *hacer coincidir el estado del qbit con el estado objetivo para ganar.
+## Dinámicas: 
+               *hacer coincidir el estado del Qbit con el estado objetivo para ganar.
 
-## Esteticas:
+## Estéticas:
 
 ## Historia: 
-               flujos de qbits a traves de compuertas lógicas.
+               flujos de qbits a través de compuertas lógicas.
 
 ## Narrativa:
+               cambio del estado de los Qbits al pasar por cada compuerta lógica.
