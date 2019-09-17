@@ -13,10 +13,12 @@
                * Explorar niveles personalizados.
                * Ratear los niveles personalizados.
 
-## Dinamicas: hacer coincidir el estado del qbit con el estado objetivo para ganar.
+## Dinamicas: 
+               *hacer coincidir el estado del qbit con el estado objetivo para ganar.
 
 ## Esteticas:
 
-## Historia: flujos de qbits a traves de compuertas lógicas.
+## Historia: 
+               flujos de qbits a traves de compuertas lógicas.
 
 ## Narrativa:
