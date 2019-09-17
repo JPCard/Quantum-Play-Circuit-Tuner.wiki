@@ -1,6 +1,6 @@
 ## Titulo: GameName
 
-## Genero: Puzzles
+## Genero: Puzzle
 
 ## Subgéneros:
 
