@@ -11,7 +11,7 @@
                (lo siguiente requiere conexión a una base de datos con niveles)
                * Crear niveles personalizados.
                * Explorar niveles personalizados.
-               * Ratear los niveles personalizados.
+               * Puntuar los niveles personalizados.
 
 ## Dinámicas: 
                *hacer coincidir el estado del Qbit con el estado objetivo para ganar.
