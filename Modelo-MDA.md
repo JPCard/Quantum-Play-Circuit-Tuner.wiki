@@ -5,21 +5,18 @@
 ## Subgéneros:
 
 ## Mecánicas:  
-               * Cambiar el estado de un qbit representado con una esfera y un vector.
-               * Uso de compuertas lógicas disponibles limitadas o no para cada nivel.
-
-               (lo siguiente requiere conexión a una base de datos con niveles)
-               * Crear niveles personalizados.
-               * Explorar niveles personalizados.
-               * Puntuar los niveles personalizados.
+               * Colocar compuertas logicas en los circuitos.
+               * Sacar compuertas logicas de los circuitos.
+               * Rotación de las esferas de estado de los Qbits.
+               * Cambiar el modo de representación del sistema de Qbits (vista esfera o vista matriz).
 
 ## Dinámicas: 
-               *hacer coincidir el estado del Qbit con el estado objetivo para ganar.
-
+               * Cambiar el estado del sistema de Qbits.
+               * Hacer coincidir el estado del sistema de Qbits con el estado objetivo para ganar.
 ## Estéticas:
 
 ## Historia: 
-               flujos de qbits a través de compuertas lógicas.
+               Flujos de Qbits a través de compuertas lógicas.
 
 ## Narrativa:
-               cambio del estado de los Qbits al pasar por cada compuerta lógica.
+               Cambio del estado de los Qbits al ser afectados por cada compuerta lógica.
